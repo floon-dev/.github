@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- The picture on the organisation's page, 1200 × 420, drawn at twice that
+     by banner.sh. The art and the fonts are those of the website: this needs
+     the floon repository beside this one. -->
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Fredoka'; font-weight: 300 700; src: url(../floon/website/fonts/fredoka.woff2) format('woff2'); }
+  @font-face { font-family: 'Flex Round'; font-weight: 400 700; src: url(../floon/website/fonts/flex-round.woff2) format('woff2'); }
+  * { box-sizing: border-box; margin: 0; }
+  main { position: relative; width: 1200px; height: 420px; overflow: hidden; border-radius: 28px; color: #16181D;
+    background: radial-gradient(50% 80% at 78% 62%, rgb(255 236 214 / 0.95), transparent 70%), linear-gradient(180deg, #CFE2F0 0%, #EEEDEA 38%, #FFDFCD 76%, #FFC7AE 100%); }
+  img, svg { position: absolute; }
+  .logo { position: absolute; top: 58px; left: 72px; display: flex; align-items: center; gap: 12px; font: 600 42px/1 'Fredoka', sans-serif; letter-spacing: -0.5px; }
+  .logo img { position: static; width: 44px; }
+  h1 { position: absolute; top: 148px; left: 70px; font: 560 82px/1.02 'Flex Round', sans-serif; letter-spacing: -0.042em; white-space: nowrap; }
+  h1 em { color: #E4502F; font-style: normal; }
+</style>
+<main>
+  <img style="width: 330px; top: 26px; left: 560px; opacity: 0.8" src="../floon/website/img/cloud-2.webp" alt="">
+  <img style="width: 440px; top: 150px; left: 815px" src="../floon/website/img/cloud-1.webp" alt="">
+  <svg style="top: 268px; left: 921px; width: 30px; height: 160px" viewBox="0 0 40 100" preserveAspectRatio="none" fill="none"><path d="M20 0C20 4.17 18.78 8.33 16.91 12.5C15.03 16.67 12.62 20.83 11.25 25C9.88 29.17 9.7 33.33 11.3 37.5C12.9 41.67 16.27 45.83 20 50C23.73 54.17 27.66 58.33 29.92 62.5C32.19 66.67 32.67 70.83 31.4 75C30.13 79.17 27.2 83.33 24.62 87.5C22.03 91.67 20 95.83 20 100" stroke="#93493A" stroke-width="2.25" vector-effect="non-scaling-stroke"/></svg>
+  <img style="width: 214px; top: 30px; left: 829px; filter: drop-shadow(0 26px 30px rgb(176 66 36 / 0.3))" src="../floon/website/img/balloon.webp" alt="">
+  <img style="width: 1500px; top: 300px; left: -150px" src="../floon/website/img/cloud-bank.webp" alt="">
+  <div class="logo"><img src="../floon/website/img/balloon.webp" alt="">floon</div>
+  <h1>Many agents.<br><em>One calm place.</em></h1>
+</main>
+</html>
