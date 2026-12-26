@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://floon.dev"><img src="https://raw.githubusercontent.com/floon-dev/.github/main/profile/banner.webp" alt="A smiling balloon above the clouds: many agents, one calm place" width="100%"></a>
+  <a href="https://floon.dev"><img src="https://raw.githubusercontent.com/floon-dev/.github/main/profile/banner.webp" alt="A smiling balloon above the clouds: many agents, one terminal" width="100%"></a>
 </p>
 
 Coding agents are fast. Keeping track of several of them is the hard part.
